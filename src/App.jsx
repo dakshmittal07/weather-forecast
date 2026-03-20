@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import Header from './Header/Header'
 import Top from './Top/Top'
 
 function App() {
